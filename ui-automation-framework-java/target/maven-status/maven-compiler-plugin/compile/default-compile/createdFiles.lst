@@ -1,0 +1,9 @@
+com\qa\framework\pages\theinternet\SecureAreaPage.class
+com\qa\framework\pages\orangehrm\OrangeLoginPage.class
+com\qa\framework\pages\theinternet\LoginPage.class
+com\qa\framework\reporting\ExtentTestNGListener.class
+com\qa\framework\pages\orangehrm\DashboardPage.class
+com\qa\framework\core\DriverFactory.class
+com\qa\framework\pages\BasePage.class
+com\qa\framework\core\ConfigReader.class
+com\qa\framework\reporting\ExtentManager.class

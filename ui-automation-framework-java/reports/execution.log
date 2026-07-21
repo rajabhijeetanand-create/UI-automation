@@ -1,0 +1,40 @@
+2026-07-21 12:23:40 [INFO ] DriverFactory - Chrome started (headless=true)
+2026-07-21 12:23:40 [INFO ] ExtentTestNGListener - STARTED: invalidLoginShowsError
+2026-07-21 12:23:40 [INFO ] LoginPage - Navigating to https://the-internet.herokuapp.com/login
+2026-07-21 12:23:45 [INFO ] LoginPage - Logging in as 'wronguser'
+2026-07-21 12:23:46 [INFO ] ExtentTestNGListener - PASSED: invalidLoginShowsError
+2026-07-21 12:23:46 [INFO ] DriverFactory - Chrome closed
+2026-07-21 12:23:48 [INFO ] DriverFactory - Chrome started (headless=true)
+2026-07-21 12:23:48 [INFO ] ExtentTestNGListener - STARTED: userCanLogOut
+2026-07-21 12:23:48 [INFO ] LoginPage - Navigating to https://the-internet.herokuapp.com/login
+2026-07-21 12:23:51 [INFO ] LoginPage - Logging in as 'tomsmith'
+2026-07-21 12:23:52 [INFO ] SecureAreaPage - Logging out
+2026-07-21 12:23:53 [INFO ] ExtentTestNGListener - PASSED: userCanLogOut
+2026-07-21 12:23:54 [INFO ] DriverFactory - Chrome closed
+2026-07-21 12:23:56 [INFO ] DriverFactory - Chrome started (headless=true)
+2026-07-21 12:23:56 [INFO ] ExtentTestNGListener - STARTED: validLoginLandsOnSecureArea
+2026-07-21 12:23:56 [INFO ] LoginPage - Navigating to https://the-internet.herokuapp.com/login
+2026-07-21 12:24:01 [INFO ] LoginPage - Logging in as 'tomsmith'
+2026-07-21 12:24:02 [INFO ] ExtentTestNGListener - PASSED: validLoginLandsOnSecureArea
+2026-07-21 12:24:02 [INFO ] DriverFactory - Chrome closed
+2026-07-21 12:24:03 [INFO ] ExtentTestNGListener - Extent Spark report written to reports/extent-spark-report.html
+2026-07-21 12:24:05 [INFO ] DriverFactory - Chrome started (headless=true)
+2026-07-21 12:24:05 [INFO ] ExtentTestNGListener - STARTED: invalidLoginShowsErrorAlert
+2026-07-21 12:24:05 [INFO ] OrangeLoginPage - Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-07-21 12:24:21 [INFO ] OrangeLoginPage - Logging in as 'WrongUser'
+2026-07-21 12:24:25 [INFO ] ExtentTestNGListener - PASSED: invalidLoginShowsErrorAlert
+2026-07-21 12:24:26 [INFO ] DriverFactory - Chrome closed
+2026-07-21 12:24:27 [INFO ] DriverFactory - Chrome started (headless=true)
+2026-07-21 12:24:27 [INFO ] ExtentTestNGListener - STARTED: sidebarSearchFiltersMenu
+2026-07-21 12:24:27 [INFO ] OrangeLoginPage - Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-07-21 12:24:34 [INFO ] OrangeLoginPage - Logging in as 'Admin'
+2026-07-21 12:24:41 [INFO ] DashboardPage - Searching sidebar menu for 'Admin'
+2026-07-21 12:24:44 [INFO ] ExtentTestNGListener - PASSED: sidebarSearchFiltersMenu
+2026-07-21 12:24:44 [INFO ] DriverFactory - Chrome closed
+2026-07-21 12:24:46 [INFO ] DriverFactory - Chrome started (headless=true)
+2026-07-21 12:24:46 [INFO ] ExtentTestNGListener - STARTED: validLoginLandsOnDashboard
+2026-07-21 12:24:46 [INFO ] OrangeLoginPage - Navigating to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-07-21 12:24:54 [INFO ] OrangeLoginPage - Logging in as 'Admin'
+2026-07-21 12:25:03 [INFO ] ExtentTestNGListener - PASSED: validLoginLandsOnDashboard
+2026-07-21 12:25:05 [INFO ] DriverFactory - Chrome closed
+2026-07-21 12:25:05 [INFO ] ExtentTestNGListener - Extent Spark report written to reports/extent-spark-report.html

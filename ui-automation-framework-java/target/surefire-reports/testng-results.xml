@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-21T12:23:23 IST" name="UI Automation Suite" finished-at="2026-07-21T12:25:05 IST" duration-ms="101197">
+    <groups>
+    </groups>
+    <test started-at="2026-07-21T12:23:23 IST" name="Login Feature - the-internet.herokuapp.com" finished-at="2026-07-21T12:24:02 IST" duration-ms="38592">
+      <class name="com.qa.tests.login.LoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:23 IST" name="setUp" finished-at="2026-07-21T12:23:40 IST" duration-ms="16857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoginShowsError()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:40 IST" name="invalidLoginShowsError" description="Login with invalid credentials shows an error message" finished-at="2026-07-21T12:23:46 IST" duration-ms="5524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginShowsError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:46 IST" name="tearDown" finished-at="2026-07-21T12:23:46 IST" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:46 IST" name="setUp" finished-at="2026-07-21T12:23:48 IST" duration-ms="1635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userCanLogOut()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:48 IST" name="userCanLogOut" description="User can log out after logging in" finished-at="2026-07-21T12:23:53 IST" duration-ms="5413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userCanLogOut -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:53 IST" name="tearDown" finished-at="2026-07-21T12:23:54 IST" duration-ms="224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:54 IST" name="setUp" finished-at="2026-07-21T12:23:56 IST" duration-ms="2427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginLandsOnSecureArea()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:23:56 IST" name="validLoginLandsOnSecureArea" description="Login with valid credentials lands on the secure area" finished-at="2026-07-21T12:24:02 IST" duration-ms="5816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginLandsOnSecureArea -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.login.LoginTests@56aaaecd]" started-at="2026-07-21T12:24:02 IST" name="tearDown" finished-at="2026-07-21T12:24:02 IST" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.login.LoginTests -->
+    </test> <!-- Login Feature - the-internet.herokuapp.com -->
+    <test started-at="2026-07-21T12:24:03 IST" name="Search Feature - OrangeHRM demo" finished-at="2026-07-21T12:25:05 IST" duration-ms="62086">
+      <class name="com.qa.tests.search.SearchTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:03 IST" name="setUp" finished-at="2026-07-21T12:24:05 IST" duration-ms="2874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoginShowsErrorAlert()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:05 IST" name="invalidLoginShowsErrorAlert" description="Login with invalid credentials shows an error alert" finished-at="2026-07-21T12:24:25 IST" duration-ms="19928" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginShowsErrorAlert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:25 IST" name="tearDown" finished-at="2026-07-21T12:24:26 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:26 IST" name="setUp" finished-at="2026-07-21T12:24:27 IST" duration-ms="1552" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="sidebarSearchFiltersMenu()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:27 IST" name="sidebarSearchFiltersMenu" description="Sidebar search filters menu items and shows a result" finished-at="2026-07-21T12:24:44 IST" duration-ms="17020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sidebarSearchFiltersMenu -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:44 IST" name="tearDown" finished-at="2026-07-21T12:24:44 IST" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:44 IST" name="setUp" finished-at="2026-07-21T12:24:46 IST" duration-ms="1231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginLandsOnDashboard()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:24:46 IST" name="validLoginLandsOnDashboard" description="Login with valid credentials lands on the dashboard" finished-at="2026-07-21T12:25:03 IST" duration-ms="17010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginLandsOnDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.tests.search.SearchTests@4409e975]" started-at="2026-07-21T12:25:03 IST" name="tearDown" finished-at="2026-07-21T12:25:05 IST" duration-ms="1966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.tests.search.SearchTests -->
+    </test> <!-- Search Feature - OrangeHRM demo -->
+  </suite> <!-- UI Automation Suite -->
+</testng-results>

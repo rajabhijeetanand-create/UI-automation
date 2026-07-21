@@ -1,0 +1,3 @@
+com\qa\tests\login\LoginTests.class
+com\qa\tests\BaseTest.class
+com\qa\tests\search\SearchTests.class

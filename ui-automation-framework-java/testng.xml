@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Tests run sequentially on purpose: the target sites are shared public
+     demo instances and get flaky under parallel logins. -->
+<suite name="UI Automation Suite" verbose="1">
+  <listeners>
+    <listener class-name="com.qa.framework.reporting.ExtentTestNGListener"/>
+  </listeners>
+  <test name="Login Feature - the-internet.herokuapp.com">
+    <classes>
+      <class name="com.qa.tests.login.LoginTests"/>
+    </classes>
+  </test>
+  <test name="Search Feature - OrangeHRM demo">
+    <classes>
+      <class name="com.qa.tests.search.SearchTests"/>
+    </classes>
+  </test>
+</suite>
