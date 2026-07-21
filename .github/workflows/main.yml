@@ -11,6 +11,11 @@ jobs:
   ui-tests:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+
+    defaults:
+      run:
+        working-directory: ui-automation-framework-java
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -19,24 +24,24 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 17
+          java-version: '17'
           cache: maven
 
-      - name: Run UI tests (headless Chrome)
-        run: mvn -B test
+      - name: Run UI tests
+        run: mvn clean test
 
       - name: Upload Extent Spark report
-        uses: actions/upload-artifact@v4
         if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: extent-spark-report
-          path: reports/
-          retention-days: 14
+          path: ui-automation-framework-java/reports/
+          if-no-files-found: ignore
 
-      - name: Upload surefire results
-        uses: actions/upload-artifact@v4
+      - name: Upload Surefire Reports
         if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: surefire-reports
-          path: target/surefire-reports/
-          retention-days: 14
+          path: ui-automation-framework-java/target/surefire-reports/
+          if-no-files-found: ignore
