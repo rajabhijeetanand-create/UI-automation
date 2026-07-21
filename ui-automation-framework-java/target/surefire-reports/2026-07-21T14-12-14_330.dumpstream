@@ -1,0 +1,5 @@
+# Created at 2026-07-21T14:12:14.911
+Boot Manifest-JAR contains absolute paths in classpath 'F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

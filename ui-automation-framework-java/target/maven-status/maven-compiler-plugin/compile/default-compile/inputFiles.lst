@@ -1,9 +1,9 @@
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\reporting\ExtentManager.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\pages\BasePage.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\pages\orangehrm\DashboardPage.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\pages\theinternet\LoginPage.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\reporting\ExtentTestNGListener.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\core\DriverFactory.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\pages\theinternet\SecureAreaPage.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\pages\orangehrm\OrangeLoginPage.java
-F:\Downloads\java-automation-frameworks\java-automation-frameworks\ui-automation-framework-java\src\main\java\com\qa\framework\core\ConfigReader.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\pages\theinternet\SecureAreaPage.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\reporting\ExtentTestNGListener.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\core\ConfigReader.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\pages\BasePage.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\pages\orangehrm\OrangeLoginPage.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\pages\orangehrm\DashboardPage.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\pages\theinternet\LoginPage.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\core\DriverFactory.java
+F:\Ui automation Gocomet\UI-automation\ui-automation-framework-java\src\main\java\com\qa\framework\reporting\ExtentManager.java
