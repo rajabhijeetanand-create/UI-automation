@@ -58,3 +58,4 @@ public class LoginTests extends BaseTest {
                 "Logout flash message should be shown");
     }
 }
+//end
